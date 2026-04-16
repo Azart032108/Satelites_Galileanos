@@ -15,3 +15,5 @@ en una composición que compara sus tamaños con el tamaño de Júpiter.
 En orden descendente, son *Ío*, *Europa*, *Ganimedes* y *Calisto*.
 
 Otros Sátelites de Jupiter son: Amaltea, Adrastea y Lisitea.
+
+Jupiter es el planeta más grande del sistema solar y el quinto en distancia del sol 
